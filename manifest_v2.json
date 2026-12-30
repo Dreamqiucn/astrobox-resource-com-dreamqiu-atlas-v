@@ -1,0 +1,130 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.v",
+    "restype": "other",
+    "name": "反重力",
+    "description": "《反重力》｜飞船还在等你们回来\n\n飞船突然受到干扰，船长下令所有人立刻撤离。可紧急传送没把大家送到同一个地方。等你回过神，船员已经散落在陌生维度的各个角落，眼前只剩一间没见过的房间，和一扇隔着尖刺的门。\n\n你得先想办法回到飞船。找到第一名同伴时，你终于知道自己不是这里唯一的人。可船上还有几个位置空着，于是你又走进传送器，去找下一个。这回要穿过的是实验室，再往前，连脚下那面墙是不是地板都得重新想一遍。每救回一个人，飞船就热闹一点，你也会听到他们走散后的故事。\n\n这里没有跳跃键。按一下「反」，你就会掉向天花板。一开始，翻上去就能绕过尖刺；后来上下都没路，只留着半截能落脚的平台。你得先想好在哪儿翻、往哪边走、什么时候翻回来。有时出口明明在右边，正确的第一步却是往左走。\n\n横握手环，用左、右和「反」三个键探索。走错了，检查点就在身后；想通了，就再往前走一间。反正还有人等着你去接。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-narrow-1.png",
+      "media/08-narrow-2.png",
+      "media/09-narrow-3.png",
+      "media/10-narrow-4.png",
+      "media/11-narrow-5.png",
+      "media/12-narrow-6.png",
+      "media/13-disclaimer.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.v",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.1.2",
+      "file_name": "",
+      "versionCode": 26,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复部分设备首次启动时出现 IMAGES ERR 的问题。\n修复资源读取异常可能导致游戏闪退的问题。\n优化内存分配及资源加载机制。\n提升低内存设备的启动稳定性，优化关卡切换体验。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.1.2",
+      "file_name": "",
+      "versionCode": 26,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复部分设备首次启动时出现 IMAGES ERR 的问题。\n修复资源读取异常可能导致游戏闪退的问题。\n优化内存分配及资源加载机制。\n提升低内存设备的启动稳定性，优化关卡切换体验。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.1.2",
+      "file_name": "",
+      "versionCode": 26,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复部分设备首次启动时出现 IMAGES ERR 的问题。\n修复资源读取异常可能导致游戏闪退的问题。\n优化内存分配及资源加载机制。\n提升低内存设备的启动稳定性，优化关卡切换体验。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.1.2",
+      "file_name": "",
+      "versionCode": 26,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复部分设备首次启动时出现 IMAGES ERR 的问题。\n修复资源读取异常可能导致游戏闪退的问题。\n优化内存分配及资源加载机制。\n提升低内存设备的启动稳定性，优化关卡切换体验。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.1.2",
+      "file_name": "",
+      "versionCode": 26,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复部分设备首次启动时出现 IMAGES ERR 的问题。\n修复资源读取异常可能导致游戏闪退的问题。\n优化内存分配及资源加载机制。\n提升低内存设备的启动稳定性，优化关卡切换体验。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.1.2",
+      "file_name": "",
+      "versionCode": 26,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复部分设备首次启动时出现 IMAGES ERR 的问题。\n修复资源读取异常可能导致游戏闪退的问题。\n优化内存分配及资源加载机制。\n提升低内存设备的启动稳定性，优化关卡切换体验。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.1.2",
+      "file_name": "",
+      "versionCode": 26,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复部分设备首次启动时出现 IMAGES ERR 的问题。\n修复资源读取异常可能导致游戏闪退的问题。\n优化内存分配及资源加载机制。\n提升低内存设备的启动稳定性，优化关卡切换体验。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.v"
+      }
+    }
+  }
+}
